@@ -100,8 +100,8 @@
 
         <!-- 項目說明區 -->
         <section class="site-project-single-description mt-5 mb-5">
-            <p><strong>Web-based PWA | 2025</strong><br><br>
-                Open-source motion sensor → OSC streaming tool<br>
+            <p><strong>Web-based PWA | 2026</strong><br><br>
+                Browser-based motion sensor → OSC streaming tool<br>
                 <a href="https://kyuchia.github.io/webgyro/" target="_blank" rel="noopener noreferrer">Live Demo</a>
                 &nbsp;|&nbsp;
                 <a href="https://github.com/kyuchia/webgyro" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -110,13 +110,14 @@
             <h4 class="mt-4" style="color: var(--bs-body-color);">About</h4>
             <br>
             <p>WebGyro turns your phone's motion sensors into a live OSC controller, entirely through the browser.
-                It captures gyroscope, accelerometer, and rotation rate data, streaming everything to your computer
-                over WebSocket. There is nothing to install: open the link on your phone and you are ready to perform.</p>
+                It captures gyroscope, accelerometer, and rotation rate data and streams it over WebSocket to a small
+                server on your computer, which converts the data into OSC messages. No mobile app is required: open
+                the link on your phone and you are ready to perform.</p>
             <br>
             <p>The project grew out of a practical need during the development of
                 <a href="project-seascape.html"><em>Seascape Serenity</em></a>, a multichannel electroacoustic
                 composition that relied on phone-based gesture control. Rather than depending on proprietary sensor apps,
-                WebGyro was built as a free, open-source tool compatible with any OSC receiver, from Max/MSP and SPAT
+                WebGyro was built as a free, publicly available tool compatible with any OSC receiver, from Max/MSP and SPAT
                 to TouchDesigner and game engines.</p>
             <br>
             <h4 class="mt-4" style="color: var(--bs-body-color);">Features</h4>
@@ -125,7 +126,7 @@
                 server configuration with customizable OSC prefix and real-time sending preview. <strong>Sensors</strong>
                 provides individual toggles for gyroscope, accelerometer, rotation rate, and shake detection, with an
                 adjustable streaming frequency. <strong>3D</strong> visualizes the phone's orientation in real time with
-                live data readouts. <strong>Pads</strong> offers eight trigger pads with haptic feedback for sending
+                live data readouts. <strong>Pads</strong> offers eight trigger pads for sending
                 discrete OSC bang messages.</p>
             <br>
             <p>Additional features include automatic WebSocket host detection, settings persistence via localStorage,
@@ -169,8 +170,7 @@
                 <div class="site-project-single-description">
                     <h4 class="mt-4" style="color: var(--bs-body-color);">Credits</h4>
                     <p> <strong>Design &amp; Development:</strong> Yu-Chia Kuo<br>
-                        <strong>Tech Stack:</strong> HTML, CSS, JavaScript (PWA), Node.js, WebSocket, OSC<br>
-                        <strong>License:</strong> Open Source
+                        <strong>Tech Stack:</strong> HTML, CSS, JavaScript (PWA), Node.js, WebSocket, OSC
                     </p>
                 </div>
             </div>
